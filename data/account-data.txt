@@ -1,0 +1,13 @@
+Format :
+accountType, accountNumber, Holdername, balance
+SAVINGS, Acc-1001, Riya Roy, 150000
+ CURRENT, Acc- 2045, Anika Mahajan, 520500
+ FD, Acc-205, Nandini Kumar, 50000
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

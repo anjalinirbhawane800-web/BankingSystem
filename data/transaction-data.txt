@@ -1,0 +1,4 @@
+accountNumber,transactionType, amount
+101, DEPOSIT, 500
+102, WITHDRAW, 400
+103, WITHDRAW, 1200 
